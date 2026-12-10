@@ -1,0 +1,10 @@
+[project]
+name = "ExplosionesGore"
+version = "1.0.0"
+description = "Explosive kills burst into blood and gibs (Flayer style)."
+authors = [{ name = "Angel" }]
+license = "MIT"
+
+[tool.sdkmod]
+name = "Explosiones con gore"
+supported_games = ["TPS"]
